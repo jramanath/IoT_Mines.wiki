@@ -1,16 +1,16 @@
-##### Principes
+#### Principes
 
 * La branche master contient une version fonctionnelle de notre projet
 * La branche develop contient la version en cours de développement
 * On ne push jamais directement sur master qui est protégée. Faire ses modifications sur une nouvelle branche de develop, puis faire une pull request qui sera validée par un des owners du repo
 
-##### Procédure pour le développement d'une nouvelle fonctionnalité
+#### Procédure pour le développement d'une nouvelle fonctionnalité
 
 * Créer une branche à partir de develop, par exemple `newFeatureSensor`
 * Faire ses modifications, commiter, pusher, puis faire une pull request
 * Attendre la code review, réagir aux commentaires, une fois la branche finalisée, on peut la merger sur `develop`
 
-##### Commandes utiles pour git
+#### Commandes utiles pour git
 
 Pour créer une nouvelle branche à partir de la branche develop : 
      

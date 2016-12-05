@@ -25,15 +25,18 @@ Pour créer une nouvelle branche à partir de la branche develop :
 S'assurer avant d'être sur la branche develop en faisant `git branch` puis `git checkout develop` si besoin.
 
 Ajouter un fichier : 
+
     $ git add NameOfTheFile
 
-Pour faire un commit en local : 
+Pour faire un commit en local :
+ 
     $ git commit -m "name of the commit, or relevant info"
 
 Verifier le satut du repository local : 
    $ git status
 
 Verifier le status du repos distant : 
+
     $ git remote show origin
 
 Pour pousser une nouvelle branche vers le repo :

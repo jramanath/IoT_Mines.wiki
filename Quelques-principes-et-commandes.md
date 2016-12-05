@@ -12,6 +12,8 @@
 
 #### Commandes utiles pour git
 
+On peut manipuler git en ligne de commande via `cmd`. Ouvrir l'interface via `Ctl+R` puis taper `cmd`.
+
 Pour créer une nouvelle branche à partir de la branche develop : 
      
      $ git checkout -b newFeatureSensor

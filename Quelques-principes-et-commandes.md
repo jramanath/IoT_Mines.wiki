@@ -22,7 +22,7 @@ Pour pousser une nouvelle branche vers le repo :
 
     $ git push -u origin newFeatureSensor
 
-Pour fusionner des commits (avant une merge sur `develop` par exemple) :
+Pour fusionner n commits (avant une merge sur `develop` par exemple) :
 
     $ git rebase -i HEAD~n
 

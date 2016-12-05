@@ -33,6 +33,7 @@ Pour faire un commit en local :
     $ git commit -m "name of the commit, or relevant info"
 
 Verifier le satut du repository local : 
+
    $ git status
 
 Verifier le status du repos distant : 

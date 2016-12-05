@@ -1,8 +1,8 @@
 #### Principes
 
-* La branche master contient une version fonctionnelle de notre projet
-* La branche develop contient la version en cours de développement
-* On ne push jamais directement sur master qui est protégée. Faire ses modifications sur une nouvelle branche de develop, puis faire une pull request qui sera validée par un des owners du repo
+* La branche `master` contient une version fonctionnelle de notre projet
+* La branche `develop` contient la version en cours de développement
+* On ne push jamais directement sur `master` qui est protégée. Faire ses modifications sur une nouvelle branche de develop, puis faire une pull request qui fera l'objet d'une validation
 
 #### Procédure pour le développement d'une nouvelle fonctionnalité
 

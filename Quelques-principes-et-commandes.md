@@ -34,7 +34,7 @@ Pour faire un commit en local :
 
 Verifier le satut du repository local : 
 
-   $ git status
+     $ git status
 
 Verifier le status du repos distant : 
 

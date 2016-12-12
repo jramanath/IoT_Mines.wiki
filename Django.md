@@ -4,6 +4,6 @@ Nous l'utiliserons en combinaison avec `Celery`, un package Python qui permet de
 
 Tutoriels:
 * pour démarrer sur Django, le [tuto](https://docs.djangoproject.com/en/1.10/intro/tutorial01/) officiel est un bon choix
-* pour Celery, idem voir la [doc](http://docs.celeryproject.org/en/latest/getting-started/first-steps-with-celery.html) du package
+* pour Celery, idem voir la [doc](http://docs.celeryproject.org/en/latest/getting-started/first-steps-with-celery.html) du package et la partie sur les tâches [récurrentes](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
 
 Celery nécessite l'installation d'un broker : nous utiliserons pour ce projet `Redis`

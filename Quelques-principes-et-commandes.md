@@ -12,7 +12,7 @@
 
 
 #### Premiere installation copie du repository : 
-        $ git clone  httpFromGitHube
+     $ git clone  httpFromGitHube
 
 #### Commandes utiles pour git
 

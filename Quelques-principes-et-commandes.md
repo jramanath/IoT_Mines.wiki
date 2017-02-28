@@ -11,6 +11,7 @@
 * Attendre la code review, réagir aux commentaires, une fois la branche finalisée, on peut la merger sur develop
 
 #### Premiere copie du repository : 
+    
     $ git clone httpFromGitHub
 
 #### Commandes utiles pour git
@@ -18,13 +19,17 @@
 On peut manipuler git en ligne de commande via cmd (pour Windows). Ouvrir l'interface via `Ctl+R` puis taper cmd.
 
 Pour créer une nouvelle branche à partir de la branche develop :  
-     $ git checkout -b newFeatureSensor
+     
+    $ git checkout -b newFeatureSensor
 
 S'assurer avant d'être sur la branche develop en faisant `git branch` puis `git checkout develop` si besoin.
 
 Pour faire un commit en local, mettre d'abord ses modifications dans la zone de "stage" (en gros la liste qui répertorie les fichiers qui vont être intégrés au prochain commit) :
+    
     $ git add .
+
 Puis faire un commit :
+    
     $ git commit -m "name of the commit, or relevant info"
 
 Verifier le statut du repo local : 

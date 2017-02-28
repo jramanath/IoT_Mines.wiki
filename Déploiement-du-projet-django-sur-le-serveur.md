@@ -1,4 +1,4 @@
-Une liste des étapes pour déployer le projet 
+Une liste des étapes pour déployer le projet django sur votre serveur :
 
 1. Créer un environnement virtuel python sur le home et installer les packages nécessaires listés sur le fichier `requirements.txt` dans le dossier sensors_manager 
     * pour l'environnement virtuel voir le paragraphe dédié sur le tuto django girls  https://tutorial.djangogirls.org/fr/installation/
@@ -12,7 +12,7 @@ Une liste des étapes pour déployer le projet
 
 5. Faire une première exécution à blanc du collecteur pour vérifier son bon fonctionnement en faisant `python manage.py collect_S3`
 
-6. Configurer le cron du serveur pour que notre job défini dans `data_collector/jobs/daily/daily_collect.py` soit lancé toutes les 5 minutes :+1: 
+6. Configurer le cron du serveur pour que notre job défini dans `data_collector/jobs/daily/daily_collect.py` soit lancé toutes les 5 minutes : 
     * faire `crontab -e` puis ajouter une instruction ressemblant à `*/5 * * * * /home/path_to_venv/bin/python /home/path_to_django/manage.py runjobs daily` 
     * pour des précision sur cron, voir : https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/executer-un-programme-a-une-heure-differee
 

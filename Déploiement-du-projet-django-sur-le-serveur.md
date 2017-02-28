@@ -10,3 +10,12 @@ Une liste des étapes pour déployer le projet
 
 4. Activer l'environnement virtuel, se placer dans le dossier contenant le fichier `manage.py` de Django puis créer la base de donnée à l'aide de la commande `python manage.py migrate`
 
+5. Faire une première exécution à blanc du collecteur pour vérifier son bon fonctionnement en faisant `python manage.py collect_S3`
+
+6. Configurer le cron du serveur pour que notre job défini dans `data_collector/jobs/daily/daily_collect.py` soit lancé toutes les 5 minutes :+1: 
+    * faire `crontab -e` puis ajouter une instruction ressemblant à `*/5 * * * * /home/path_to_venv/bin/python /home/path_to_django/manage.py runjobs daily` 
+    * pour des précision sur cron, voir : https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/executer-un-programme-a-une-heure-differee
+
+
+ 
+

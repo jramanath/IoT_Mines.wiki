@@ -22,7 +22,9 @@ Une liste des étapes pour déployer le projet django sur votre serveur :
 
 9. Notre pipeline est prêt ! 
 
-10. BONUS : on pourrait continuer la configuration en installant apache (taper `install apache` sur Google, voir par exemple http://www.linux-france.org/prj/edu/archinet/systeme/ch16s02.html) puis en configurant le `mod_wsgi` de Django (voir https://docs.djangoproject.com/fr/1.10/howto/deployment/wsgi/modwsgi/) pour se mettre dans des conditions "de production" classique
+10. BONUS : on pourrait continuer la configuration en installant apache, puis en configurant le `mod_wsgi` de Django pour se mettre dans des conditions "de production" classique
+    * pour apache, voir par exemple http://www.linux-france.org/prj/edu/archinet/systeme/ch16s02.html
+    * pour mod_wsgi voir https://docs.djangoproject.com/fr/1.10/howto/deployment/wsgi/modwsgi/
 
 
  

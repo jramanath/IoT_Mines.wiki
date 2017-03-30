@@ -6,7 +6,7 @@ Une liste des étapes pour déployer le projet django sur votre serveur :
 
 2. Cloner le projet sur le serveur, faire un git pull puis basculer sur la bonne branche
 
-3. Copier coller le fichier `setting_env_template.py` le renommer en `settings_env.py` puis compléter les paramètres, définir le dossier accueillant les logs `LOGS_DIR` dans le home, exemple : `/home/jacques/log/`
+3. Copier coller le fichier `setting_env_template.py` le renommer en `settings_env.py` puis compléter les paramètres, définir le dossier accueillant les logs `LOGS_DIR` dans le home, exemple : `/home/jacques/log/` ainsi que le dossier accueillant les données de capteur si solution locale, exemple `/home/jacques/cache/`
 
 4. Activer l'environnement virtuel, se placer dans le dossier contenant le fichier `manage.py` de Django puis créer la base de donnée à l'aide de la commande `python manage.py migrate`
 
@@ -18,7 +18,7 @@ Une liste des étapes pour déployer le projet django sur votre serveur :
 
 7. Lancer le projet en mode "debug" et en nohup pour qu'il reste actif même si vous vous déconnectez du serveur : `nohup python manage.py runserver &`
 
-8. Vérifier le bon fonctionnement de l'exécution du collecteur en déposant si besoin des fichiers json manuellement dans le bucket S3
+8. Vérifier le bon fonctionnement de l'exécution du collecteur en déposant si besoin des fichiers json manuellement dans le bucket S3 ou le dossier local
 
 9. Notre pipeline est prêt ! 
 
